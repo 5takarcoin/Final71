@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@import './base.css';
+@import './jobs.css';
+@import './candidates.css';
+@import './resumes.css';
+@import './applications.css';
+@import './fraud.css';
+@import './audit.css';
+@import './subscriptions.css';
+@import './monitoring.css';
+@import './member4.css';
